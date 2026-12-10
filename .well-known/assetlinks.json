@@ -1,0 +1,16 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.ourfuture.family",
+      "sha256_cert_fingerprints": [
+        "DC:36:96:E9:E1:C2:16:E3:AC:FE:05:D3:BC:1B:E7:43:16:A7:05:BD:74:3E:32:B0:AB:11:F1:77:A0:A2:03:36",
+        "F9:B9:81:E7:3F:97:F8:93:DF:84:01:D5:60:D4:1E:5A:B7:C8:0E:AF:DB:A4:A8:13:33:DD:32:35:BC:0D:FC:B2",
+        "16:F1:24:46:B4:F1:08:76:32:DC:9E:E3:AD:2E:C7:D5:98:A9:58:C9:2A:01:EF:E1:8F:02:37:42:DC:A5:3C:38"
+      ]
+    }
+  }
+]
